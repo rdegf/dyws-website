@@ -66,7 +66,6 @@ $email = filter_input(INPUT_POST, 'email', FILTER_VALIDATE_EMAIL);
 $first = $clean('first_name', 60); $last = $clean('last_name', 80);
 $phone = $clean('phone', 40);
 $intention = trim(mb_substr(strip_tags((string)($_POST['intention'] ?? '')), 0, 1500));
-$curious   = ($_POST['botswana'] ?? '') === 'yes';
 if ($trap !== '') { header('Location: ' . $page . '?registered=1#register'); exit; }   // bot: pretend success
 if (!$email || $first === '' || $last === '' || $phone === '') { header('Location: ' . $page . '?error=1#register'); exit; }
 $name = "$first $last";
@@ -105,7 +104,6 @@ if ($token) {
     'Language' => ['select' => ['name' => $nl ? 'NL' : 'EN']],
     'Intention' => $txt($intention),
     'Newsletter' => ['checkbox' => true],
-    'Interested in Botswana trail' => ['checkbox' => $curious],
   ];
   if ($leadId) { $props['Participant'] = ['relation' => [['id' => $leadId]]]; }
   [$c3, $r3] = notion($token, 'POST', 'pages', ['parent' => ['database_id' => HIKE_DB], 'properties' => $props]);
@@ -135,7 +133,6 @@ if (is_array($scfg) && !empty($scfg['api_token'])) {
 $wait = $status === 'Waiting list';
 $from = "From: Discover Your Wild Self <website@discoveryourwildself.com>\r\nContent-Type: text/plain; charset=UTF-8\r\n";
 $summary = "Name: $name\nEmail: $email\nMobile: $phone\nLanguage: " . ($nl ? 'Dutch' : 'English')
-         . "\nCurious about the Botswana trail: " . ($curious ? 'yes' : 'no')
          . "\nIntention:\n" . ($intention !== '' ? $intention : '-') . "\n\nRegistered: $now\n";
 $toRick = @mail(RICK, '=?UTF-8?B?' . base64_encode(($wait ? 'WAITING LIST – ' : '') . "Hike 20 Dec: $name") . '?=',
   "New registration for the Discover Your Wild Self Hike on Sunday 20 December.\nStatus: $status\n$notionNote\n$senderNote\n\n$summary",
