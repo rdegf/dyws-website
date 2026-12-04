@@ -51,11 +51,16 @@ h2{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:clam
 .card{background:#F3EEE4;border-radius:8px;padding:32px}
 .card dl{margin:0}.card dt{font-size:12px;letter-spacing:.18em;font-weight:600;color:#9C5B22;margin-top:18px}.card dt:first-child{margin-top:0}.card dd{margin:4px 0 0;font-size:15px;color:#1B1E19}
 .why{background:#22301F;color:#FAF7F1}
-.photos{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:12px;margin-top:64px}
-.photos img{width:100%;height:340px;object-fit:cover;border-radius:8px;display:block}
-.credit{font-size:12px;color:#8A8D84;margin:8px 0 0}
-@media(max-width:860px){.photos{grid-template-columns:1fr 1fr;margin-top:40px}.photos img{height:220px}.photos img:first-child{grid-column:1/-1}}
 .why .lbl{color:#E3B07A}
+.inimg{margin:32px 0 0}.inimg img{width:100%;height:auto;border-radius:8px;display:block}
+.inimg figcaption{font-size:12px;color:#8A8D84;margin-top:8px}
+.why{background-color:#22301F;background-image:linear-gradient(180deg,rgba(28,38,26,.8),rgba(28,38,26,.9)),url(/images/hike/pines.jpg);background-size:100% 100%,cover;background-position:0 0,center 55%;background-repeat:no-repeat,no-repeat}
+@media(max-width:860px){.why{background-position:0 0,25% center}}
+.reggrid{display:grid;grid-template-columns:.85fr 1.15fr;gap:56px;align-items:center}
+.regimg img{width:100%;aspect-ratio:1/1;height:auto;object-fit:cover;object-position:33% 50%;border-radius:8px;display:block}
+.reggrid .regbox{max-width:none;margin:0}
+@media(max-width:860px){.reggrid{grid-template-columns:1fr;gap:32px}.regimg img{aspect-ratio:2/1}}
+
 .grid4{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;margin-top:40px}
 @media(max-width:860px){.grid4{grid-template-columns:1fr}}@media(max-width:560px){.grid4{grid-template-columns:1fr}}
 .grid4 h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:24px;line-height:1.2;margin:14px 0 8px}
@@ -103,24 +108,20 @@ footer a{color:#5A5E54}
 </div></header>
 <main>
 <section class="s"><div class="wrap two">
-<div><h2>Over de wandeling</h2><p class="muted">Op zondag 20 december nodig ik je uit voor een ochtendwandeling van drie uur door Nationaal Park Zuid-Kennemerland, met het bezoekerscentrum in Overveen als startpunt.</p><p class="muted">Met een kleine groep van maximaal 15 mensen lopen we rustig en met aandacht: we letten op sporen en tekens, luisteren, en delen wat de natuur ons kan leren over aanwezigheid, leiderschap en de keuzes die we maken in ons leven.</p><p class="muted">Onderweg is er volop tijd om elkaar te leren kennen, en om me alles te vragen over de <a href="/nl/">Discover Your Wild Self-trail</a> in de Okavango Delta in Botswana (18–26 april 2027).</p></div>
+<div><h2>Over de wandeling</h2><p class="muted">Op zondag 20 december nodig ik je uit voor een ochtendwandeling van drie uur door Nationaal Park Zuid-Kennemerland, met het bezoekerscentrum in Overveen als startpunt.</p><p class="muted">Met een kleine groep van maximaal 15 mensen lopen we rustig en met aandacht: we letten op sporen en tekens, luisteren, en delen wat de natuur ons kan leren over aanwezigheid, leiderschap en de keuzes die we maken in ons leven.</p><p class="muted">Onderweg is er volop tijd om elkaar te leren kennen, en om me alles te vragen over de <a href="/nl/">Discover Your Wild Self-trail</a> in de Okavango Delta in Botswana (18–26 april 2027).</p>
+<figure class="inimg"><img src="/images/hike/dunes.jpg" alt="Plassen en duinen in de Kennemerduinen" width="900" height="600" ><figcaption>Foto’s: Jiří Komárek / Wikimedia Commons, en anderen.</figcaption></figure></div>
 <div class="card"><p class="lbl">PRAKTISCHE INFORMATIE</p><dl><dt>LOCATIE</dt><dd>Bezoekerscentrum De Kennemerduinen, Zeeweg 12, 2051 EC Overveen (<a href="https://www.google.com/maps/search/?api=1&query=Bezoekerscentrum+De+Kennemerduinen%2C+Zeeweg+12%2C+2051+EC+Overveen" target="_blank" rel="noopener">kaart</a>)</dd><dt>TIJD</dt><dd>09.30–12.30 uur. Kom graag 15 minuten eerder, dan kunnen we op tijd vertrekken.</dd><dt>MEENEMEN</dt><dd>Stevige wandelschoenen, warme en waterdichte kleding, water, iets te eten, en eventueel een notitieboekje en pen en iets om op te zitten.</dd><dt>KOSTEN</dt><dd>Gratis.</dd><dt>GROEPSGROOTTE</dt><dd>Max. 15 personen; wie het eerst komt, het eerst maalt. Is de wandeling vol, dan kun je je aanmelden voor de wachtlijst.</dd><dt>WEER</dt><dd>De wandeling gaat bij (bijna) elk weer door.</dd></dl></div>
 </div>
-<div class="wrap"><div class="photos">
-<img src="/images/hike/dunes.jpg" alt="Plassen en duinen in de Kennemerduinen" width="900" height="600" loading="lazy">
-<img src="/images/hike/horse.jpg" alt="Een konikpaard in de duinen bij zonsondergang" width="830" height="416" loading="lazy" style="object-position:35% 50%">
-<img src="/images/hike/pines.jpg" alt="Dennen bij zonsondergang aan een duinmeer" width="1200" height="900" loading="lazy" style="object-position:30% 50%">
-</div><p class="credit">Foto’s: Jiří Komárek / Wikimedia Commons, en anderen.</p></div>
 </section>
-<section class="s why"><div class="wrap">
+<section class="s why" aria-label="Waarom meedoen?"><div class="wrap">
 <h2>Waarom meedoen?</h2>
 <div class="grid4"><div><p class="k">01</p><h3>Vertraag en kom tot rust</h3><p>Stap even uit het tempo van alledag en de drukke weken voor de feestdagen. Maak ruimte om te ademen, te reflecteren en afstand te nemen.</p></div><div><p class="k">02</p><h3>Proef alvast de Botswana-trail</h3><p>Ervaar hoe ik werk, en stel al je vragen over de trail in de Okavango Delta in het echt.</p></div><div><p class="k">03</p><h3>Ontmoet gelijkgestemden</h3><p>Voer waardevolle gesprekken met anderen die nieuwsgierig zijn naar groei, leiderschap, natuur en bewuster leven.</p></div></div>
 </div></section>
 <section class="s rick"><div class="wrap rick-grid">
-<img src="/images/rick.jpg" alt="Rick de Gaay Fortman" width="623" height="935" loading="lazy">
+<img src="/images/rick.jpg" alt="Rick de Gaay Fortman" width="623" height="935" >
 <div><p class="lbl">JE GIDS</p><h2>Over Rick de Gaay Fortman</h2><p class="muted">Rick is gecertificeerd coach, ademwerkdocent en gediplomeerd FGASA-natuurgids, en werkt daarnaast als onafhankelijk strategieconsultant.</p><p class="muted">Hij heeft een passie voor natuur, psychologie, transformatie en avontuur. Hij fietste van Kaapstad naar Nairobi, beklom de Kilimanjaro en reed overland van Nairobi naar Londen.</p><p class="muted">Hij organiseert natuurretreats in Nederland en leidt de <a href="/nl/">Discover Your Wild Self-trail</a>, een achtdaagse leiderschapstrail door de Okavango Delta in Botswana.</p></div>
 </div></section>
-<section class="s reg" id="register"><div class="wrap"><div class="regbox">
+<section class="s reg" id="register"><div class="wrap reggrid"><div class="regimg"><img src="/images/hike/horse.jpg" alt="Een konikpaard in de duinen bij zonsondergang" width="830" height="416" ></div><div class="regbox">
 <h2>Aanmelden</h2>
 <p class="muted" id="formintro">Meld je hieronder aan. Je ontvangt een bevestiging per e-mail met alle details.</p>
 <div class="msg" id="ok" role="status"><h3>Je bent aangemeld!</h3><p>Dank je wel. Je ontvangt een bevestiging per e-mail met alle details. Tot zondag 20 december!</p></div>
