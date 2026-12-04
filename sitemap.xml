@@ -70,4 +70,16 @@
     <xhtml:link rel="alternate" hreflang="nl" href="https://discoveryourwildself.com/nl/verhalen/vertragen-om-te-versnellen/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://discoveryourwildself.com/stories/slow-down-to-speed-up/"/>
   </url>
+  <url>
+    <loc>https://discoveryourwildself.com/hike/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://discoveryourwildself.com/hike/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://discoveryourwildself.com/nl/wandeling/"/>
+  </url>
+  <url>
+    <loc>https://discoveryourwildself.com/nl/wandeling/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://discoveryourwildself.com/hike/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://discoveryourwildself.com/nl/wandeling/"/>
+  </url>
 </urlset>
