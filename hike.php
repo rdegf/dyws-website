@@ -118,7 +118,7 @@ $senderNote = 'Newsletter: not added (sender-config.php not found). Please add b
 $scfg = cfg('sender-config.php');
 if (is_array($scfg) && !empty($scfg['api_token'])) {
   $group = ($nl && !empty($scfg['group_nl'])) ? $scfg['group_nl'] : ($scfg['group_en'] ?? '');
-  $payload = ['email' => $email, 'firstname' => $first, 'lastname' => $last, 'trigger_automation' => true];
+  $payload = ['email' => $email, 'firstname' => $first, 'lastname' => $last, 'trigger_automation' => false];   // no welcome e-mail; they just receive the next newsletter
   if ($group !== '') { $payload['groups'] = [$group]; }
   $ch = curl_init('https://api.sender.net/v2/subscribers');
   curl_setopt_array($ch, [CURLOPT_POST => true, CURLOPT_RETURNTRANSFER => true, CURLOPT_TIMEOUT => 10,
